@@ -6,8 +6,9 @@
 </p>
 
 <p align="center">
-  <img src="assets/harness-map.gif" width="520" alt="AI チームの 3D マップ（Claude Code のエージェント・知識・データのつながり）"><br>
-  <sub>My AI team, mapped in 3D — Claude Code agents, their knowledge and data.<br>AI エージェントのチームと、その知識・データのつながりを 3D で見るマップ</sub>
+  <img src="assets/harness-map.gif" height="230" alt="AI チームの 3D マップ（Claude Code のエージェント・知識・データのつながり）">
+  <img src="assets/harness-sys.gif" height="230" alt="会社の仕組みの 3D マップ（Boss・AI の役・外部コンサルのつながり）"><br>
+  <sub>My AI team, mapped in 3D — left: agents, their knowledge and data / right: how the team works together.<br>AI エージェントのチームを 3D で見るマップ。左：知識とデータのつながり／右：会社の仕組み（役・層・外部コンサル）</sub>
 </p>
 
 ## About
