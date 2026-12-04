@@ -5,6 +5,11 @@
   毎日の「ちょっと不便」を、小さくて気持ちいいアプリにする個人開発者です。
 </p>
 
+<p align="center">
+  <img src="assets/harness-map.gif" width="520" alt="AI チームの 3D マップ（Claude Code のエージェント・知識・データのつながり）"><br>
+  <sub>My AI team, mapped in 3D — Claude Code agents, their knowledge and data.<br>AI エージェントのチームと、その知識・データのつながりを 3D で見るマップ</sub>
+</p>
+
 ## About
 
 モバイル・Web・デスクトップのアプリを、企画からデザイン・公開まで一人で作っています。App Store で公開中のアプリもあります。
